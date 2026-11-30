@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/tesla-dispatch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/tesla-dispatch/"/>
   <id>https://cfmayer.github.io/tesla-dispatch/</id>
-  <updated>2026-11-27T09:05:36-05:00</updated>
+  <updated>2026-11-30T09:23:14-05:00</updated>
   <author><name>The Tesla Dispatch</name></author>
   <icon>https://cfmayer.github.io/tesla-dispatch/apple-touch-icon.png</icon>
   <rights>The Tesla Dispatch is an independent weekday digest of public news, X posts, regulatory filings and market data about Tesla, Inc., and is not affiliated with the company. Quotes are verbatim; emoji in quoted posts are omitted for print. Market data are delayed and may be revised. Not investment advice.</rights>
+  <entry>
+    <title>Monday, November 30, 2026: Report says Tesla and SpaceX are near an all-stock merger</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/tesla-dispatch/issues/2026-11-30/"/>
+    <link rel="enclosure" type="application/pdf" length="3286924" href="https://cfmayer.github.io/tesla-dispatch/issues/2026-11-30/tesla-dispatch-2026-11-30.pdf"/>
+    <id>https://cfmayer.github.io/tesla-dispatch/issues/2026-11-30/</id>
+    <published>2026-11-30T08:00:00-05:00</published>
+    <updated>2026-11-30T09:23:14-05:00</updated>
+    <summary type="html">&lt;p&gt;SpaceX and Tesla are close to agreeing an all-stock merger, The Wall Street Journal reported Sunday, according to &lt;a href=&quot;https://www.investing.com/news/stock-market-news/spacex-and-tesla-near-allstock-merger-deal-wsj-reports-5054864&quot;&gt;Investing.com&lt;/a&gt;, with a deal possible by year-end or early 2027. Brokerage CLSA raised Tesla to Outperform on Monday morning and lifted its price target to $520 from $400, and the shares were up about 2% before the bell, &lt;a href=&quot;https://www.cnbc.com/2026/11/30/tesla-spacex-merger-clsa-upgrade.html&quot;&gt;CNBC&lt;/a&gt; reported. Neither company has announced a deal.&lt;/p&gt;&lt;p&gt;Elon Musk said a point-to-drive feature for FSD v15 is coming &quot;in a week or two,&quot; and the Dutch regulator said it has had no relevant incidents to act on since approving Tesla&#x27;s driver-assistance system in April. Tesla Charging posted 17 new Supercharger sites last week, mapped in section IV. TSLA rose 5.2% to $400.00 in Friday&#x27;s shortened session. Shareholders meet Thursday, Dec. 3.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Friday, November 27, 2026: A record 285 Cybercabs on Thanksgiving push Tesla past 1,000 in Texas</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/tesla-dispatch/issues/2026-11-27/"/>
