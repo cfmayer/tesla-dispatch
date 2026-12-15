@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/tesla-dispatch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/tesla-dispatch/"/>
   <id>https://cfmayer.github.io/tesla-dispatch/</id>
-  <updated>2026-12-14T10:51:48-05:00</updated>
+  <updated>2026-12-15T09:07:32-05:00</updated>
   <author><name>The Tesla Dispatch</name></author>
   <icon>https://cfmayer.github.io/tesla-dispatch/apple-touch-icon.png</icon>
   <rights>The Tesla Dispatch is an independent weekday digest of public news, X posts, regulatory filings and market data about Tesla, Inc., and is not affiliated with the company. Quotes are verbatim unless marked as translated; emoji in quoted posts are omitted for print. Market data are delayed and may be revised. Not investment advice.</rights>
+  <entry>
+    <title>Tuesday, December 15, 2026: EU member states approve Tesla Assisted Driving for the whole bloc</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/tesla-dispatch/issues/2026-12-15/"/>
+    <link rel="enclosure" type="application/pdf" length="489527" href="https://cfmayer.github.io/tesla-dispatch/issues/2026-12-15/tesla-dispatch-2026-12-15.pdf"/>
+    <id>https://cfmayer.github.io/tesla-dispatch/issues/2026-12-15/</id>
+    <published>2026-12-15T08:00:00-05:00</published>
+    <updated>2026-12-15T09:07:32-05:00</updated>
+    <summary type="html">&lt;p&gt;European Union countries voted on Tuesday morning to let the Netherlands extend its approval of Tesla&#x27;s driver-assistance system, sold in Europe as Tesla Assisted Driving, across the EU; the European Commission plans to adopt the formal decision in January, and Tesla says rollout will begin once it is published. In the U.S., FSD (Supervised) v15.1.2 began rolling out on Monday evening, and Tesla&#x27;s Robotaxi fleet now averages 367,000 miles a day, by Tesla&#x27;s own counter.&lt;/p&gt;&lt;p&gt;TSLA rose 3.8% to $362.57 on Monday while the S&amp;amp;P 500 fell 1.15%, after China appeared on the list of markets on Tesla&#x27;s FSD subscription support page, &lt;a href=&quot;https://www.investing.com/news/stock-market-news/why-is-tesla-stock-rallying-today-93CH-5085598&quot;&gt;Investing.com&lt;/a&gt; reported. Shares were 2.25% higher in premarket trading at 7:58 a.m. EST Tuesday after the EU vote, &lt;a href=&quot;https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html&quot;&gt;CNBC&lt;/a&gt; reported. Tesla officer Xiaotong Zhu filed two notices on Monday afternoon covering the proposed sale of 32,970 shares.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Monday, December 14, 2026: FSD v15.1.1 arrives with the Holiday Update a day before Europe&#x27;s vote</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/tesla-dispatch/issues/2026-12-14/"/>
