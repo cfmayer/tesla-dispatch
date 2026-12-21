@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/tesla-dispatch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/tesla-dispatch/"/>
   <id>https://cfmayer.github.io/tesla-dispatch/</id>
-  <updated>2026-12-18T11:20:14-05:00</updated>
+  <updated>2026-12-21T12:07:19-05:00</updated>
   <author><name>The Tesla Dispatch</name></author>
   <icon>https://cfmayer.github.io/tesla-dispatch/apple-touch-icon.png</icon>
   <rights>The Tesla Dispatch is an independent weekday digest of public news, X posts, regulatory filings and market data about Tesla, Inc., and is not affiliated with the company. Quotes are verbatim unless marked as translated; emoji in quoted posts are omitted for print. Market data are delayed and may be revised. Not investment advice.</rights>
+  <entry>
+    <title>Monday, December 21, 2026: Switzerland approves Tesla Assisted Driving, and the rollout begins</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/tesla-dispatch/issues/2026-12-21/"/>
+    <link rel="enclosure" type="application/pdf" length="4241574" href="https://cfmayer.github.io/tesla-dispatch/issues/2026-12-21/tesla-dispatch-2026-12-21.pdf"/>
+    <id>https://cfmayer.github.io/tesla-dispatch/issues/2026-12-21/</id>
+    <published>2026-12-21T08:00:00-05:00</published>
+    <updated>2026-12-21T12:07:19-05:00</updated>
+    <summary type="html">&lt;p&gt;Tesla&#x27;s Europe, Middle East &amp;amp; Africa account &lt;a aria-label=&quot;posted: @teslaeurope on X&quot; href=&quot;https://x.com/teslaeurope/status/2134954543490425252&quot;&gt;posted&lt;/a&gt; at 5:10 a.m. EST Monday, &quot;A Christmas miracle now rolling out to Swiss owners,&quot; and added in a reply, &quot;&lt;a href=&quot;https://x.com/teslaeurope/status/2134954581046014335&quot;&gt;Local laws apply&lt;/a&gt;.&quot; Tesla later said in a statement that Swiss authorities had approved Tesla Assisted Driving, the European name for Full Self-Driving (Supervised), and that the subscription would cost 99 Swiss francs a month; Thomas Rohrbach, a spokesperson for the Federal Roads Office, confirmed to &lt;a href=&quot;https://www.watson.ch/schweiz/digital/930533533-tesla-erhaelt-in-der-schweiz-zulassung-fuer-fahrassistenten&quot;&gt;watson.ch&lt;/a&gt; that the office had approved Tesla&#x27;s application.&lt;/p&gt;&lt;p&gt;Over the weekend, Tesla partly restored Robotaxi rides in Round Rock, Texas, after a Cybercab crash, and an update to the Tesla app added controls for personally owned Cybercabs. Tesla said it has invested about $25 billion in Texas since 2020. TSLA rose 4.60% to $393.33 on Friday in a broad rally, and Chief Financial Officer Vaibhav Taneja reported exercising options on 7,200 shares without selling any.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Friday, December 18, 2026: Robotaxis steer clear of 45 mph roads after a Cybercab crash</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/tesla-dispatch/issues/2026-12-18/"/>
