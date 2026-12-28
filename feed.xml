@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/tesla-dispatch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/tesla-dispatch/"/>
   <id>https://cfmayer.github.io/tesla-dispatch/</id>
-  <updated>2026-12-25T09:44:48-05:00</updated>
+  <updated>2026-12-28T10:51:19-05:00</updated>
   <author><name>The Tesla Dispatch</name></author>
   <icon>https://cfmayer.github.io/tesla-dispatch/apple-touch-icon.png</icon>
   <rights>The Tesla Dispatch is an independent weekday digest of public news, X posts, regulatory filings and market data about Tesla, and is not affiliated with the company. Quotes are verbatim; emoji in quoted posts are omitted for print. Market data are delayed and may be revised. Not investment advice.</rights>
+  <entry>
+    <title>Monday, December 28, 2026: FSD v15.2 reaches early-access owners with Tap to Go and Grok voice control</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/tesla-dispatch/issues/2026-12-28/"/>
+    <link rel="enclosure" type="application/pdf" length="3544143" href="https://cfmayer.github.io/tesla-dispatch/issues/2026-12-28/tesla-dispatch-2026-12-28.pdf"/>
+    <id>https://cfmayer.github.io/tesla-dispatch/issues/2026-12-28/</id>
+    <published>2026-12-28T08:00:00-05:00</published>
+    <updated>2026-12-28T10:51:19-05:00</updated>
+    <summary type="html">&lt;p&gt;Tesla released Full Self-Driving (FSD) v15.2 to employees on Christmas Eve and to early-access owners on Christmas Day, as part of software update 2026.44.25.15. The update adds Tap to Go, which lets a driver tap a spot in Reality View to park or pull over, and lets Grok start Self-Driving, change the speed profile, reroute and add stops by voice.&lt;/p&gt;&lt;p&gt;A privately owned Cybercab drove off on its own Sunday morning to charge while its owner walked his dog. Japan adopted rules dropping steering-wheel, pedal and mirror requirements for qualifying driverless vehicles, effective Sunday. Tesla Charging posted 26 new Supercharger sites with 272 stalls in the week to Monday morning. Markets were closed Friday for Christmas, so TSLA&#x27;s latest close remains Thursday&#x27;s $393.52.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Friday, December 25, 2026: First Cybercabs drive themselves to private buyers as Tesla previews tap-anywhere FSD v15.2</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/tesla-dispatch/issues/2026-12-25/"/>
