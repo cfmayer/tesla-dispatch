@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/tesla-dispatch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/tesla-dispatch/"/>
   <id>https://cfmayer.github.io/tesla-dispatch/</id>
-  <updated>2026-12-28T10:51:19-05:00</updated>
+  <updated>2026-12-29T09:17:52-05:00</updated>
   <author><name>The Tesla Dispatch</name></author>
   <icon>https://cfmayer.github.io/tesla-dispatch/apple-touch-icon.png</icon>
   <rights>The Tesla Dispatch is an independent weekday digest of public news, X posts, regulatory filings and market data about Tesla, and is not affiliated with the company. Quotes are verbatim; emoji in quoted posts are omitted for print. Market data are delayed and may be revised. Not investment advice.</rights>
+  <entry>
+    <title>Tuesday, December 29, 2026: Tesla starts driver-assistance rollout in Sweden</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/tesla-dispatch/issues/2026-12-29/"/>
+    <link rel="enclosure" type="application/pdf" length="873281" href="https://cfmayer.github.io/tesla-dispatch/issues/2026-12-29/tesla-dispatch-2026-12-29.pdf"/>
+    <id>https://cfmayer.github.io/tesla-dispatch/issues/2026-12-29/</id>
+    <published>2026-12-29T08:00:00-05:00</published>
+    <updated>2026-12-29T09:17:52-05:00</updated>
+    <summary type="html">&lt;p&gt;Tesla began rolling out its supervised Full Self-Driving (FSD) software in Sweden on Monday, making it the 14th European Union country to allow the system. Saudi Arabia began supervised trials in Riyadh, while Austria said drivers there still cannot use the software.&lt;/p&gt;&lt;p&gt;Tesla engineer Phil Duan said FSD v15.2.1 will roll out before the new year. US safety regulators widened an investigation into Tesla door handles to about 3.7 million vehicles. TSLA closed Monday down 1.95% at $385.83.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Monday, December 28, 2026: FSD v15.2 reaches early-access owners with Tap to Go and Grok voice control</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/tesla-dispatch/issues/2026-12-28/"/>
